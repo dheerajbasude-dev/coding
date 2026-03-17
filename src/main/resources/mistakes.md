@@ -1,0 +1,3 @@
+- Forgot edge case for empty array
+- Used recursion → stack overflow
+- Missed hashmap optimization
